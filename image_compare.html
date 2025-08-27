@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="image_compare.css" type="text/css">
+    <title>Image Table</title>
+</head>
+
+<body>
+    <!-- <h3>Compare results</h3> -->
+    <div id="buttonContainer"></div>
+    <hr>
+    <div id="controlsWrapper">
+        <div id="columnToggleControls"></div>
+        <div id="imageNameToggleControl"></div>
+        <div id="zoomControls">
+            <button id="zoomInBtn" title="Zoom In">+</button>
+            <button id="zoomOutBtn" title="Zoom Out">−</button>
+            <button id="zoomResetBtn" title="Reset Zoom">Reset</button>
+        </div>
+    </div>
+    <hr>
+    <div class="table-container">
+        <table id="imageTable">
+            <thead class="sticky-header"></thead>
+            <tbody></tbody>
+        </table>
+    </div>
+    <div id="overlay"></div>
+    <div class="popup" id="comparisonPopup" role="dialog" aria-modal="true">
+        <button class="close-btn" id="closePopupBtn" aria-label="Close popup">&times;</button>
+
+        <div class="popup-hint">
+            <span style="display:inline-block; vertical-align:middle;">&#128070; Scroll to zoom</span>
+        </div>
+
+        <div class="image-wrapper">
+            <img id="beforeImage" src="" alt="Before Image">
+            <div class="after-image" id="afterContainer">
+                <img id="afterImage" src="" alt="After Image">
+            </div>
+        </div>
+        <!-- <label for="slider">Adjust Comparison</label> -->
+        <div class="slider-row">
+            <input type="range" id="slider" class="slider" min="0" max="100" value="90" title="Adjust the comparison slider">
+        </div>
+        <div class="popup-image-names-row">
+            <div id="popupImageNames-l" class="popup-image-names"></div>
+            <div id="popupImageNames-r" class="popup-image-names"></div>
+        </div>
+        <div id="panDebugDiv" class="pan-debug"></div>
+    </div>
+    <script src="image_compare.js"></script>
+</body>
+
+</html>
