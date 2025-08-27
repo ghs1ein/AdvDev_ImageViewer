@@ -1,1 +1,10 @@
-
+jun_evk_model_vs_classic_AI0.json
+jun_evk_vs_softpipe_AI0.json
+jun_evk_vs_softpipe_AI1.json
+jun_hdr_train_retuned_dataset.json
+jun_softpipe_retuned_model_vs_old_model_w_blc.json
+ssg_closest_activations_mae_rel.json
+ssg_closest_activations_wasserstein.json
+ssg_closest_activations_wasserstein_rel.json
+ssg_hdr_train_retune_2.json
+ssg_seg_evgdata_SE.json
