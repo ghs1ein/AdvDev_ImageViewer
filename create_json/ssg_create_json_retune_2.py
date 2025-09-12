@@ -1,0 +1,70 @@
+import json
+import os
+from glob import glob
+import warnings
+import subprocess
+
+
+experiment_name = f'ssg_hdr_train_retune_2'
+# ROOT PATH where the data is stored
+root_path = '/hd2/data_hdr/generated/generated_log_hmf_vin_ltm_cfa/hdr/'
+current_file_dir = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
+
+
+def create_symlink(src, dst):
+    if not os.path.exists(os.path.join(current_file_dir, dst)):
+        os.symlink(src, os.path.join(current_file_dir, dst))
+    else:
+        warnings.warn('Symbolic link already exists in %s. To overwrite, remove the old one first, else ignore.' % dst)
+        # raise FileExistsError('Symbolic link already exists in %s' % dst)
+
+def _change_name(fname, new_string):
+    splitted = fname.split('/')
+    splitted[-1] = new_string
+    new_fname = os.path.join(*splitted)
+    return new_fname
+
+
+symlink_dst_root = os.path.join(os.path.dirname(os.path.dirname(__file__)), 'symlinks')
+os.makedirs(symlink_dst_root, exist_ok=True)
+symlink_rel_path = 'symlinks/root_%s' % experiment_name
+symlink_dst = os.path.join(os.path.dirname(os.path.dirname(__file__)), symlink_rel_path)
+create_symlink(root_path, symlink_dst)
+
+##### TO BE PREPARED BY USER #####
+
+# Create list for first column of the table in order of rows
+drc_path_list_old = glob(os.path.join(root_path, '20250804', '*/*/*drc.jpg'))
+drc_path_list_old = [path.replace(root_path, '') for path in drc_path_list_old]
+image_path_list_old = [path.replace('drc.jpg', 'tm.png') for path in drc_path_list_old]
+
+drc_path_list_new = [path.replace('20250804/', '20250827/') for path in drc_path_list_old]
+image_path_list_new = [path.replace('drc.jpg', 'tm.png') for path in drc_path_list_new]
+
+
+# image_path_list_mask = [_change_name(path, 'Mask.jpg') for path in drc_path_list_seg]
+# image_path_list_invmask = [_change_name(path, 'Inverse mask.jpg') for path in drc_path_list_seg]
+
+##### TO BE PREPARED BY USER END #####
+
+# Create the structure for the json. Do not change unless you know what you are doing
+json_dict = {'columns':[],
+             'root_path': [],
+             'pairs': {}
+            }
+# zip them in order of columns
+display_list = zip(image_path_list_old, image_path_list_new, drc_path_list_old, drc_path_list_new)
+json_dict['root_path'] = [symlink_rel_path, symlink_rel_path, symlink_rel_path, symlink_rel_path]
+json_dict['columns'] = ['Round 1 images', 'Round 2 images','Round 1 DRC', 'Round 2 DRC']
+
+# Add data to the json and save it
+for kk, item in enumerate(display_list):
+    dataset = item[0].split('/')[-3]
+    if dataset not in json_dict['pairs']:
+        json_dict['pairs'][dataset] = []
+    json_dict['pairs'][dataset].append(item)
+
+with open(os.path.join(current_file_dir, 'json/%s.json' % experiment_name), 'w') as f:
+    json.dump(json_dict, f, indent=4)
+
+subprocess.run("ls %s/json > %s/json_list.txt" % (current_file_dir, current_file_dir), shell=True, capture_output=True, text=True)

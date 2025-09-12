@@ -1,0 +1,86 @@
+{
+    "columns": [
+        "Without Segmentation",
+        "With Segmentation alg2",
+        "With Segmentation alg7-33",
+        "With Segmentation alg7-25",
+        "DRC No Segment",
+        "DRC Segment alg2",
+        "DRC Segment alg7-33",
+        "DRC Segment alg7-25"
+    ],
+    "root_path": [
+        "symlinks/root_seg_evgdata_SE",
+        "symlinks/root_seg_evgdata_SE",
+        "symlinks/root_seg_evgdata_SE",
+        "symlinks/root_seg_evgdata_SE",
+        "symlinks/root_seg_evgdata_SE",
+        "symlinks/root_seg_evgdata_SE",
+        "symlinks/root_seg_evgdata_SE",
+        "symlinks/root_seg_evgdata_SE"
+    ],
+    "pairs": {
+        "model_HDR_SE": [
+            [
+                "1x/model_HDR_SE/out_noseg/Raw45476_IMX290_1920x1080_14-10-b_000/Merged_DRC.jpg",
+                "1x/model_HDR_SE/out_seg_alg2/Raw45476_IMX290_1920x1080_14-10-b_000/Merged_DRC.jpg",
+                "1x/model_HDR_SE/out_seg_alg7-33/Raw45476_IMX290_1920x1080_14-10-b_000/Merged_DRC.jpg",
+                "1x/model_HDR_SE/out_seg_alg7-25/Raw45476_IMX290_1920x1080_14-10-b_000/Merged_DRC.jpg",
+                "1x/model_HDR_SE/out_noseg/Raw45476_IMX290_1920x1080_14-10-b_000/Raw45476_IMX290_1920x1080_14-10-b_000_Fr1_fig.png",
+                "1x/model_HDR_SE/out_seg_alg2/Raw45476_IMX290_1920x1080_14-10-b_000/Raw45476_IMX290_1920x1080_14-10-b_000_Fr1_fig.png",
+                "1x/model_HDR_SE/out_seg_alg7-33/Raw45476_IMX290_1920x1080_14-10-b_000/Raw45476_IMX290_1920x1080_14-10-b_000_Fr1_fig.png",
+                "1x/model_HDR_SE/out_seg_alg7-25/Raw45476_IMX290_1920x1080_14-10-b_000/Raw45476_IMX290_1920x1080_14-10-b_000_Fr1_fig.png"
+            ],
+            [
+                "1x/model_HDR_SE/out_noseg/Raw42940_IMX290_1920x1080_14-10-b_000/Merged_DRC.jpg",
+                "1x/model_HDR_SE/out_seg_alg2/Raw42940_IMX290_1920x1080_14-10-b_000/Merged_DRC.jpg",
+                "1x/model_HDR_SE/out_seg_alg7-33/Raw42940_IMX290_1920x1080_14-10-b_000/Merged_DRC.jpg",
+                "1x/model_HDR_SE/out_seg_alg7-25/Raw42940_IMX290_1920x1080_14-10-b_000/Merged_DRC.jpg",
+                "1x/model_HDR_SE/out_noseg/Raw42940_IMX290_1920x1080_14-10-b_000/Raw42940_IMX290_1920x1080_14-10-b_000_Fr1_fig.png",
+                "1x/model_HDR_SE/out_seg_alg2/Raw42940_IMX290_1920x1080_14-10-b_000/Raw42940_IMX290_1920x1080_14-10-b_000_Fr1_fig.png",
+                "1x/model_HDR_SE/out_seg_alg7-33/Raw42940_IMX290_1920x1080_14-10-b_000/Raw42940_IMX290_1920x1080_14-10-b_000_Fr1_fig.png",
+                "1x/model_HDR_SE/out_seg_alg7-25/Raw42940_IMX290_1920x1080_14-10-b_000/Raw42940_IMX290_1920x1080_14-10-b_000_Fr1_fig.png"
+            ],
+            [
+                "1x/model_HDR_SE/out_noseg/Raw45632_IMX290_1920x1080_14-10-b_000/Merged_DRC.jpg",
+                "1x/model_HDR_SE/out_seg_alg2/Raw45632_IMX290_1920x1080_14-10-b_000/Merged_DRC.jpg",
+                "1x/model_HDR_SE/out_seg_alg7-33/Raw45632_IMX290_1920x1080_14-10-b_000/Merged_DRC.jpg",
+                "1x/model_HDR_SE/out_seg_alg7-25/Raw45632_IMX290_1920x1080_14-10-b_000/Merged_DRC.jpg",
+                "1x/model_HDR_SE/out_noseg/Raw45632_IMX290_1920x1080_14-10-b_000/Raw45632_IMX290_1920x1080_14-10-b_000_Fr1_fig.png",
+                "1x/model_HDR_SE/out_seg_alg2/Raw45632_IMX290_1920x1080_14-10-b_000/Raw45632_IMX290_1920x1080_14-10-b_000_Fr1_fig.png",
+                "1x/model_HDR_SE/out_seg_alg7-33/Raw45632_IMX290_1920x1080_14-10-b_000/Raw45632_IMX290_1920x1080_14-10-b_000_Fr1_fig.png",
+                "1x/model_HDR_SE/out_seg_alg7-25/Raw45632_IMX290_1920x1080_14-10-b_000/Raw45632_IMX290_1920x1080_14-10-b_000_Fr1_fig.png"
+            ],
+            [
+                "3x/model_HDR_SE/out_noseg/Raw29520_20210_20118_4137_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Merged_DRC.jpg",
+                "3x/model_HDR_SE/out_seg_alg2/Raw29520_20210_20118_4137_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Merged_DRC.jpg",
+                "3x/model_HDR_SE/out_seg_alg7-33/Raw29520_20210_20118_4137_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Merged_DRC.jpg",
+                "3x/model_HDR_SE/out_seg_alg7-25/Raw29520_20210_20118_4137_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Merged_DRC.jpg",
+                "3x/model_HDR_SE/out_noseg/Raw29520_20210_20118_4137_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Raw29520_20210_20118_4137_IMX290_1920x1080_14-10-b_Offs0-901-1148_000_Fr1_fig.png",
+                "3x/model_HDR_SE/out_seg_alg2/Raw29520_20210_20118_4137_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Raw29520_20210_20118_4137_IMX290_1920x1080_14-10-b_Offs0-901-1148_000_Fr1_fig.png",
+                "3x/model_HDR_SE/out_seg_alg7-33/Raw29520_20210_20118_4137_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Raw29520_20210_20118_4137_IMX290_1920x1080_14-10-b_Offs0-901-1148_000_Fr1_fig.png",
+                "3x/model_HDR_SE/out_seg_alg7-25/Raw29520_20210_20118_4137_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Raw29520_20210_20118_4137_IMX290_1920x1080_14-10-b_Offs0-901-1148_000_Fr1_fig.png"
+            ],
+            [
+                "3x/model_HDR_SE/out_noseg/Raw30035_21270_21224_4294_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Merged_DRC.jpg",
+                "3x/model_HDR_SE/out_seg_alg2/Raw30035_21270_21224_4294_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Merged_DRC.jpg",
+                "3x/model_HDR_SE/out_seg_alg7-33/Raw30035_21270_21224_4294_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Merged_DRC.jpg",
+                "3x/model_HDR_SE/out_seg_alg7-25/Raw30035_21270_21224_4294_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Merged_DRC.jpg",
+                "3x/model_HDR_SE/out_noseg/Raw30035_21270_21224_4294_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Raw30035_21270_21224_4294_IMX290_1920x1080_14-10-b_Offs0-901-1148_000_Fr1_fig.png",
+                "3x/model_HDR_SE/out_seg_alg2/Raw30035_21270_21224_4294_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Raw30035_21270_21224_4294_IMX290_1920x1080_14-10-b_Offs0-901-1148_000_Fr1_fig.png",
+                "3x/model_HDR_SE/out_seg_alg7-33/Raw30035_21270_21224_4294_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Raw30035_21270_21224_4294_IMX290_1920x1080_14-10-b_Offs0-901-1148_000_Fr1_fig.png",
+                "3x/model_HDR_SE/out_seg_alg7-25/Raw30035_21270_21224_4294_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Raw30035_21270_21224_4294_IMX290_1920x1080_14-10-b_Offs0-901-1148_000_Fr1_fig.png"
+            ],
+            [
+                "3x/model_HDR_SE/out_noseg/Raw29257_28725_28672_4384_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Merged_DRC.jpg",
+                "3x/model_HDR_SE/out_seg_alg2/Raw29257_28725_28672_4384_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Merged_DRC.jpg",
+                "3x/model_HDR_SE/out_seg_alg7-33/Raw29257_28725_28672_4384_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Merged_DRC.jpg",
+                "3x/model_HDR_SE/out_seg_alg7-25/Raw29257_28725_28672_4384_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Merged_DRC.jpg",
+                "3x/model_HDR_SE/out_noseg/Raw29257_28725_28672_4384_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Raw29257_28725_28672_4384_IMX290_1920x1080_14-10-b_Offs0-901-1148_000_Fr1_fig.png",
+                "3x/model_HDR_SE/out_seg_alg2/Raw29257_28725_28672_4384_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Raw29257_28725_28672_4384_IMX290_1920x1080_14-10-b_Offs0-901-1148_000_Fr1_fig.png",
+                "3x/model_HDR_SE/out_seg_alg7-33/Raw29257_28725_28672_4384_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Raw29257_28725_28672_4384_IMX290_1920x1080_14-10-b_Offs0-901-1148_000_Fr1_fig.png",
+                "3x/model_HDR_SE/out_seg_alg7-25/Raw29257_28725_28672_4384_IMX290_1920x1080_14-10-b_Offs0-901-1148_000/Raw29257_28725_28672_4384_IMX290_1920x1080_14-10-b_Offs0-901-1148_000_Fr1_fig.png"
+            ]
+        ]
+    }
+}
