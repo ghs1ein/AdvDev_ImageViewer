@@ -12,7 +12,7 @@ model_name = 'jun_HDR_retune_gui_20250804'
 cameras = ['Sirius', 'Polaris']  # 'P' is for P20, 'Sirius' is for Sirius
 filter_str = ['HDR_edr', 'HDR_odr', 'HDR_mo']
 filter_str_fpath = '/hd2/data/DRC_test_Oct2025/representative_captures.txt'
-isfiltered = False
+isfiltered = True
 # max_rank_to_show = 5
 # ROOT PATH where the data is stored
 
@@ -56,7 +56,7 @@ for camera in cameras:
     camera_image_list = filter_file_list(camera_image_list, filter_str, keep=True)
     if isfiltered:
         camera_image_list = filter_file_list(camera_image_list, filter_str_fpath, keep=True)
-
+    camera_image_list = sorted(camera_image_list)
     model_drc_list = [str(Path(path).parent / ('drc_%s.jpg' % model_name)) for path in camera_image_list]
     log2hist_list = [str(Path(path).parent / 'input_hist.jpg') for path in camera_image_list]
     exp_hist_list = [str(Path(path).parent / 'exp_hist.jpg') for path in camera_image_list]
@@ -67,7 +67,7 @@ for camera in cameras:
     evk_image_list = filter_file_list(evk_image_list, filter_str, keep=True)
     if isfiltered:
         evk_image_list = filter_file_list(evk_image_list, filter_str_fpath, keep=True)
-    
+    evk_image_list = sorted(evk_image_list)
     boost_table_list = [[str(f) for f in Path(os.path.join(evk_root_path, path)).parent.glob('boost_table_comparison_logbase*.jpg')] for path in evk_image_list]
     boost_table_list = [str(Path(p[0]).relative_to(evk_root_path)) for p in boost_table_list]
     assert len(boost_table_list) == len(evk_image_list)
