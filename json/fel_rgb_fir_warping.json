@@ -247,11 +247,11 @@
                 "fig1_FLIR_01564_fig2_FLIR_01564_warped_intersection.jpg"
             ],
             [
-                "FLIR_1568.jpg",
-                "FLIR_1568.jpeg",
-                "fig1_FLIR_1568_fig2_FLIR_1568_fused_homography_roma.jpg",
-                "fig1_FLIR_1568_fig2_FLIR_1568_fused_fundamental_roma.jpg",
-                "fig1_FLIR_1568_fig2_FLIR_1568_warped_intersection.jpg"
+                "FLIR_01568.jpg",
+                "FLIR_01568.jpeg",
+                "fig1_FLIR_01568_fig2_FLIR_01568_fused_homography_roma.jpg",
+                "fig1_FLIR_01568_fig2_FLIR_01568_fused_fundamental_roma.jpg",
+                "fig1_FLIR_01568_fig2_FLIR_01568_warped_intersection.jpg"
             ],
             [
                 "FLIR_01570.jpg",
@@ -420,6 +420,99 @@
                 "fig1_FLIR_03018_fig2_FLIR_03018_fused_homography_roma.jpg",
                 "fig1_FLIR_03018_fig2_FLIR_03018_fused_fundamental_roma.jpg",
                 "fig1_FLIR_03018_fig2_FLIR_03018_warped_intersection.jpg"
+            ],
+            [
+                "FLIR_03022.jpg",
+                "FLIR_03022.jpeg",
+                "fig1_FLIR_03022_fig2_FLIR_03022_fused_homography_roma.jpg",
+                "fig1_FLIR_03022_fig2_FLIR_03022_fused_fundamental_roma.jpg",
+                "fig1_FLIR_03022_fig2_FLIR_03022_warped_intersection.jpg"
+            ]
+        ],
+        "FLIR_mistakes": [
+            [
+                "FLIR_00211.jpg",
+                "FLIR_00211.jpeg",
+                "fig1_FLIR_00211_fig2_FLIR_00211_fused_homography_roma.jpg",
+                "fig1_FLIR_00211_fig2_FLIR_00211_fused_fundamental_roma.jpg",
+                "fig1_FLIR_00211_fig2_FLIR_00211_warped_intersection.jpg"
+            ],
+            [
+                "FLIR_00286.jpg",
+                "FLIR_00286.jpeg",
+                "fig1_FLIR_00286_fig2_FLIR_00286_fused_homography_roma.jpg",
+                "fig1_FLIR_00286_fig2_FLIR_00286_fused_fundamental_roma.jpg",
+                "fig1_FLIR_00286_fig2_FLIR_00286_warped_intersection.jpg"
+            ],
+            [
+                "FLIR_00578.jpg",
+                "FLIR_00578.jpeg",
+                "fig1_FLIR_00578_fig2_FLIR_00578_fused_homography_roma.jpg",
+                "fig1_FLIR_00578_fig2_FLIR_00578_fused_fundamental_roma.jpg",
+                "fig1_FLIR_00578_fig2_FLIR_00578_warped_intersection.jpg"
+            ],
+            [
+                "FLIR_00852.jpg",
+                "FLIR_00852.jpeg",
+                "fig1_FLIR_00852_fig2_FLIR_00852_fused_homography_roma.jpg",
+                "fig1_FLIR_00852_fig2_FLIR_00852_fused_fundamental_roma.jpg",
+                "fig1_FLIR_00852_fig2_FLIR_00852_warped_intersection.jpg"
+            ],
+            [
+                "FLIR_00999.jpg",
+                "FLIR_00999.jpeg",
+                "fig1_FLIR_00999_fig2_FLIR_00999_fused_homography_roma.jpg",
+                "fig1_FLIR_00999_fig2_FLIR_00999_fused_fundamental_roma.jpg",
+                "fig1_FLIR_00999_fig2_FLIR_00999_warped_intersection.jpg"
+            ],
+            [
+                "FLIR_01030.jpg",
+                "FLIR_01030.jpeg",
+                "fig1_FLIR_01030_fig2_FLIR_01030_fused_homography_roma.jpg",
+                "fig1_FLIR_01030_fig2_FLIR_01030_fused_fundamental_roma.jpg",
+                "fig1_FLIR_01030_fig2_FLIR_01030_warped_intersection.jpg"
+            ],
+            [
+                "FLIR_00922.jpg",
+                "FLIR_00922.jpeg",
+                "fig1_FLIR_00922_fig2_FLIR_00922_fused_homography_roma.jpg",
+                "fig1_FLIR_00922_fig2_FLIR_00922_fused_fundamental_roma.jpg",
+                "fig1_FLIR_00922_fig2_FLIR_00922_warped_intersection.jpg"
+            ],
+            [
+                "FLIR_01090.jpg",
+                "FLIR_01090.jpeg",
+                "fig1_FLIR_01090_fig2_FLIR_01090_fused_homography_roma.jpg",
+                "fig1_FLIR_01090_fig2_FLIR_01090_fused_fundamental_roma.jpg",
+                "fig1_FLIR_01090_fig2_FLIR_01090_warped_intersection.jpg"
+            ],
+            [
+                "FLIR_02642.jpg",
+                "FLIR_02642.jpeg",
+                "fig1_FLIR_02642_fig2_FLIR_02642_fused_homography_roma.jpg",
+                "fig1_FLIR_02642_fig2_FLIR_02642_fused_fundamental_roma.jpg",
+                "fig1_FLIR_02642_fig2_FLIR_02642_warped_intersection.jpg"
+            ],
+            [
+                "FLIR_02668.jpg",
+                "FLIR_02668.jpeg",
+                "fig1_FLIR_02668_fig2_FLIR_02668_fused_homography_roma.jpg",
+                "fig1_FLIR_02668_fig2_FLIR_02668_fused_fundamental_roma.jpg",
+                "fig1_FLIR_02668_fig2_FLIR_02668_warped_intersection.jpg"
+            ],
+            [
+                "FLIR_02935.jpg",
+                "FLIR_02935.jpeg",
+                "fig1_FLIR_02935_fig2_FLIR_02935_fused_homography_roma.jpg",
+                "fig1_FLIR_02935_fig2_FLIR_02935_fused_fundamental_roma.jpg",
+                "fig1_FLIR_02935_fig2_FLIR_02935_warped_intersection.jpg"
+            ],
+            [
+                "FLIR_02992.jpg",
+                "FLIR_02992.jpeg",
+                "fig1_FLIR_02992_fig2_FLIR_02992_fused_homography_roma.jpg",
+                "fig1_FLIR_02992_fig2_FLIR_02992_fused_fundamental_roma.jpg",
+                "fig1_FLIR_02992_fig2_FLIR_02992_warped_intersection.jpg"
             ],
             [
                 "FLIR_03022.jpg",
