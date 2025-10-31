@@ -1,0 +1,69 @@
+{
+    "columns": [
+        "RGB-orig",
+        "FIR-orig",
+        "homogr-warp",
+        "fund-mat-warp",
+        "dense-field-warp"
+    ],
+    "root_path": [
+        "symlinks/root_fir_rgb_warping_local/local/RGB",
+        "symlinks/root_fir_rgb_warping_local/local/FIR",
+        "symlinks/root_fir_rgb_warping_local/local/output",
+        "symlinks/root_fir_rgb_warping_local/local/output",
+        "symlinks/root_fir_rgb_warping_local/local/output"
+    ],
+    "pairs": {
+        "captures": [
+            [
+                "rgb_00013.png",
+                "fir_00013.png",
+                "fig1_rgb_00013_fig2_fir_00013_fused_homography_roma.jpg",
+                "fig1_rgb_00013_fig2_fir_00013_fused_fundamental_roma.jpg",
+                "fig1_rgb_00013_fig2_fir_00013_warped_intersection.jpg"
+            ],
+            [
+                "rgb_00015.png",
+                "fir_00015.png",
+                "fig1_rgb_00015_fig2_fir_00015_fused_homography_roma.jpg",
+                "fig1_rgb_00015_fig2_fir_00015_fused_fundamental_roma.jpg",
+                "fig1_rgb_00015_fig2_fir_00015_warped_intersection.jpg"
+            ],
+            [
+                "rgb_00035.png",
+                "fir_00035.png",
+                "fig1_rgb_00035_fig2_fir_00035_fused_homography_roma.jpg",
+                "fig1_rgb_00035_fig2_fir_00035_fused_fundamental_roma.jpg",
+                "fig1_rgb_00035_fig2_fir_00035_warped_intersection.jpg"
+            ],
+            [
+                "rgb_00045.png",
+                "fir_00045.png",
+                "fig1_rgb_00045_fig2_fir_00045_fused_homography_roma.jpg",
+                "fig1_rgb_00045_fig2_fir_00045_fused_fundamental_roma.jpg",
+                "fig1_rgb_00045_fig2_fir_00045_warped_intersection.jpg"
+            ],
+            [
+                "rgb_00052.png",
+                "fir_00052.png",
+                "fig1_rgb_00052_fig2_fir_00052_fused_homography_roma.jpg",
+                "fig1_rgb_00052_fig2_fir_00052_fused_fundamental_roma.jpg",
+                "fig1_rgb_00052_fig2_fir_00052_warped_intersection.jpg"
+            ],
+            [
+                "rgb_00067.png",
+                "fir_00067.png",
+                "fig1_rgb_00067_fig2_fir_00067_fused_homography_roma.jpg",
+                "fig1_rgb_00067_fig2_fir_00067_fused_fundamental_roma.jpg",
+                "fig1_rgb_00067_fig2_fir_00067_warped_intersection.jpg"
+            ],
+            [
+                "rgb_00076.png",
+                "fir_00076.png",
+                "fig1_rgb_00076_fig2_fir_00076_fused_homography_roma.jpg",
+                "fig1_rgb_00076_fig2_fir_00076_fused_fundamental_roma.jpg",
+                "fig1_rgb_00076_fig2_fir_00076_warped_intersection.jpg"
+            ]
+        ]
+    }
+}
