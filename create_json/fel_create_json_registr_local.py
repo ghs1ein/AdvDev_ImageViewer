@@ -8,7 +8,7 @@ from helpers import create_symlink, filter_file_list
 
 experiment_name = 'fir_rgb_warping_local'
 datasets =['captures']
-frames = ['00013','00015','00035','00045','00052','00067', '00076']
+frames = ['00013','00015','00035','00045','00052','00067', '00076','00080','00085','00090','00095']
 
 root_path_rgb = '/hd3/data/captures/rgb'
 root_path_fir = '/hd3/data/captures/fir'
