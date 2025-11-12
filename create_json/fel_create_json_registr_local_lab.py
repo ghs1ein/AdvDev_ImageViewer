@@ -7,7 +7,7 @@ from helpers import create_symlink, filter_file_list
 
 
 experiment_name = 'fir_rgb_warping_local_lab'
-datasets =['captures']
+datasets =['lab_captures']
 frames = ['2_00027', '3_00017', '3_00055', '3_00062', '3_00068', '3_00070', '3_00090', '4_00022', '5_00094', '6_00016', '6_00051', '6_00057', '6_00064', '7_00039', '8_00072', '9_00003', '9_00037', '9_00051', '10_00037',
        '10_00069', '12_00007', '13_00025', '13_00062', '13_00065', '13_00083', '13_00090']
 
@@ -40,8 +40,8 @@ json_dict = {'columns':[],
              'root_path': [],
              'pairs': {}
             }
-json_dict['columns'] = ['RGB-orig', 'FIR-orig','homogr-warp', 'fund-mat-warp', 'dense-field-warp']
-json_dict['root_path'] = [symlink_rgb_orig, symlink_fir_orig, symlink_output, symlink_output, symlink_output]
+json_dict['columns'] = ['RGB-orig', 'FIR-orig','homogr-warp', 'fund-mat-warp', 'dense-field-warp', 'fir-warped']
+json_dict['root_path'] = [symlink_rgb_orig, symlink_fir_orig, symlink_output, symlink_output, symlink_output, symlink_output]
 
 for ds in datasets:
     rgbs= []
@@ -49,14 +49,16 @@ for ds in datasets:
     homogrs= []
     fund_mats = []
     dense_fields= []
+    fir_warps = []
     for frame in frames:
         rgbs.append('rgb_%s.png' % frame)
         firs.append('fir_%s.png' % frame)
         homogrs.append( 'fig1_rgb_%s_fig2_fir_%s_fused_homography_roma.jpg' % (frame, frame))
         fund_mats.append( 'fig1_rgb_%s_fig2_fir_%s_fused_fundamental_roma.jpg' % (frame, frame))
         dense_fields.append( 'fig1_rgb_%s_fig2_fir_%s_warped_intersection.jpg' % (frame, frame))
+        fir_warps.append( 'fig1_rgb_%s_fig2_fir_%s_warped_fir.jpg' % (frame, frame))
 
-    rows = list(zip(rgbs, firs, homogrs, fund_mats, dense_fields))
+    rows = list(zip(rgbs, firs, homogrs, fund_mats, dense_fields, fir_warps))
 
     json_dict['pairs'][ds] = rows
 
