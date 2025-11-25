@@ -7,11 +7,11 @@ from helpers import create_symlink, filter_file_list
 
 
 # metric = 'mae'
-experiment_name = 'live_test_standardRGB2YUV_OP_HDR'
+experiment_name = 'live_test_standardRGB2YUV_OP_SE'
 model_name = 'jun_HDR_retune_gui_20250804'
-cameras = ['SiriusHDR', 'PolarisHDR', 'KaminoHDR', 'DenebHDR']  # 'P' is for P20, 'Sirius' is for Sirius
-filter_str = ['HDR', 'HDROpt']
-filter_folder = ["fromBoardRaw_cameraTuningPkg_['CustomCE', 'DisablePostMD', 'DisableChromaScale']_1me1s"]
+cameras = ['PolarisSE', 'KaminoSE']  # 'P' is for P20, 'Sirius' is for Sirius
+filter_str = ['SE', 'HDROff']
+filter_folder = ["fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s"]
 filter_str_fpath = 'representative_captures.txt'
 isfiltered = False
 # max_rank_to_show = 5
@@ -82,7 +82,7 @@ for camera in cameras:
 
     evk_rgb2yuv_image_list = [
     path.replace(
-        "fromBoardRaw_cameraTuningPkg_['CustomCE', 'DisablePostMD', 'DisableChromaScale']_1me1s",
+        filter_folder[0],
         "fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s"
     ) #if 'jun_HDR_retune_gui_20250804' in path and 'SE' in path else path
     for path in evk_image_list

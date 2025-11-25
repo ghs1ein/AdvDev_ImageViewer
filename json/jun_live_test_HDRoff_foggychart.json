@@ -1,0 +1,601 @@
+{
+    "columns": [
+        "EVK original",
+        "EVK standardRGB2YUV OP",
+        "EVK DRC",
+        "Boost Table"
+    ],
+    "root_path": [
+        "symlinks/root_live_test_HDRoff_foggychart/evk",
+        "symlinks/root_live_test_HDRoff_foggychart/evk",
+        "symlinks/root_live_test_HDRoff_foggychart/evk"
+    ],
+    "pairs": {
+        "RawCaptureSirius": [
+            [
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCaptureSirius/20251024_OS05A20_foggychart1_default_15h30_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart1_default_15h30_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart1_default_15h30_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart1_default_15h30_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCaptureSirius/20251024_OS05A20_foggychart1_default_15h30_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart1_default_15h30_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart1_default_15h30_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart1_default_15h30_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCaptureSirius/20251024_OS05A20_foggychart1_m0804_15h35_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart1_m0804_15h35_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart1_m0804_15h35_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart1_m0804_15h35_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCaptureSirius/20251024_OS05A20_foggychart1_m0804_15h35_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart1_m0804_15h35_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart1_m0804_15h35_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart1_m0804_15h35_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_default_15h51_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_default_15h51_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_default_15h51_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_default_15h51_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_default_15h51_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_default_15h51_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_default_15h51_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_default_15h51_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_default_iDefogOff_15h53_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_default_iDefogOff_15h53_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_default_iDefogOff_15h53_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_default_iDefogOff_15h53_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_default_iDefogOff_15h53_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_default_iDefogOff_15h53_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_default_iDefogOff_15h53_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_default_iDefogOff_15h53_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_idefogOff_m0804_15h48_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_idefogOff_m0804_15h48_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_idefogOff_m0804_15h48_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_idefogOff_m0804_15h48_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_idefogOff_m0804_15h48_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_idefogOff_m0804_15h48_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_idefogOff_m0804_15h48_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_idefogOff_m0804_15h48_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_m0804_15h46_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_m0804_15h46_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_m0804_15h46_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_m0804_15h46_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_m0804_15h46_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_m0804_15h46_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_m0804_15h46_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_m0804_15h46_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_m0804_16h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_m0804_16h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_m0804_16h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_m0804_16h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_m0804_16h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_m0804_16h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_m0804_16h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCaptureSirius/20251024_OS05A20_foggychart2_m0804_16h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ]
+        ],
+        "RawCapturePolaris": [
+            [
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building01_m0804_10h58_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_building03_m0804_15h17_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_city01_11h56_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_11h56_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_11h56_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_11h56_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_city01_11h56_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_11h56_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_11h56_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_11h56_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_city01_11h56_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_11h56_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_11h56_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_11h56_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_11h56_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_11h56_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_11h56_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_11h56_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_11h56_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_11h56_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_11h56_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_11h56_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h02_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h02_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h02_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h02_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h02_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h02_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h02_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h02_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h02_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h02_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h02_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h02_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h02_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h02_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h02_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h02_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h21_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h21_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h21_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h21_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h21_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h21_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h21_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h21_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h21_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h21_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h21_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h21_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h21_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h21_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h21_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h21_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h30_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h30_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h30_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h30_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h30_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h30_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h30_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h30_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h30_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h30_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h30_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h30_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h30_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h30_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h30_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_city01_m0804_13h30_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office01_m0804_11h14_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office01_m0804_11h14_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office01_m0804_11h14_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office01_m0804_11h14_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office01_m0804_11h14_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office01_m0804_11h14_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office01_m0804_11h14_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office01_m0804_11h14_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office01_m0804_11h14_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office01_m0804_11h14_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office01_m0804_11h14_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office01_m0804_11h14_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office01_m0804_11h14_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office01_m0804_11h14_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office01_m0804_11h14_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office01_m0804_11h14_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office02_m0804_13h10_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office02_m0804_13h10_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office02_m0804_13h10_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office02_m0804_13h10_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office02_m0804_13h10_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office02_m0804_13h10_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office02_m0804_13h10_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office02_m0804_13h10_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office02_m0804_13h10_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office02_m0804_13h10_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office02_m0804_13h10_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office02_m0804_13h10_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office02_m0804_13h10_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office02_m0804_13h10_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office02_m0804_13h10_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office02_m0804_13h10_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office03_m0804_13h37_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office03_m0804_13h37_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office03_m0804_13h37_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office03_m0804_13h37_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office03_m0804_13h37_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office03_m0804_13h37_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office03_m0804_13h37_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office03_m0804_13h37_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office03_m0804_13h37_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office03_m0804_13h37_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office03_m0804_13h37_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office03_m0804_13h37_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office03_m0804_13h37_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office03_m0804_13h37_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office03_m0804_13h37_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office03_m0804_13h37_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office04_m0804_13h42_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office04_m0804_13h42_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office04_m0804_13h42_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office04_m0804_13h42_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office04_m0804_13h42_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office04_m0804_13h42_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office04_m0804_13h42_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office04_m0804_13h42_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office04_m0804_13h42_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office04_m0804_13h42_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office04_m0804_13h42_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office04_m0804_13h42_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office04_m0804_13h42_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office04_m0804_13h42_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office04_m0804_13h42_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office04_m0804_13h42_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office05_m0804_13h59_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office05_m0804_13h59_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office05_m0804_13h59_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office05_m0804_13h59_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office05_m0804_13h59_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office05_m0804_13h59_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office05_m0804_13h59_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office05_m0804_13h59_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office05_m0804_13h59_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office05_m0804_13h59_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office05_m0804_13h59_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office05_m0804_13h59_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office05_m0804_13h59_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office05_m0804_13h59_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office05_m0804_13h59_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office05_m0804_13h59_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office06_m0804_14h08_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office06_m0804_14h08_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office06_m0804_14h08_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office06_m0804_14h08_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office06_m0804_14h08_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office06_m0804_14h08_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office06_m0804_14h08_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office06_m0804_14h08_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office06_m0804_14h08_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office06_m0804_14h08_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office06_m0804_14h08_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office06_m0804_14h08_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office06_m0804_14h08_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office06_m0804_14h08_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office06_m0804_14h08_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office06_m0804_14h08_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office07_m0804_14h13_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office07_m0804_14h13_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office07_m0804_14h13_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office07_m0804_14h13_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office07_m0804_14h13_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office07_m0804_14h13_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office07_m0804_14h13_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office07_m0804_14h13_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office07_m0804_14h13_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office07_m0804_14h13_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office07_m0804_14h13_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office07_m0804_14h13_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office07_m0804_14h13_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office07_m0804_14h13_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office07_m0804_14h13_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office07_m0804_14h13_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office08_m0804_14h23_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office08_m0804_14h23_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office08_m0804_14h23_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office08_m0804_14h23_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office08_m0804_14h23_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office08_m0804_14h23_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office08_m0804_14h23_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office08_m0804_14h23_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office08_m0804_14h23_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office08_m0804_14h23_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office08_m0804_14h23_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office08_m0804_14h23_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_office08_m0804_14h23_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office08_m0804_14h23_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office08_m0804_14h23_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_office08_m0804_14h23_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_studio01_m0804_14h39_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio01_m0804_14h39_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio01_m0804_14h39_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio01_m0804_14h39_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_studio01_m0804_14h39_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio01_m0804_14h39_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio01_m0804_14h39_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio01_m0804_14h39_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_studio01_m0804_14h39_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio01_m0804_14h39_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio01_m0804_14h39_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio01_m0804_14h39_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_studio01_m0804_14h39_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio01_m0804_14h39_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio01_m0804_14h39_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio01_m0804_14h39_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_studio02_m0804_14h47_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio02_m0804_14h47_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio02_m0804_14h47_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio02_m0804_14h47_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_studio02_m0804_14h47_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio02_m0804_14h47_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio02_m0804_14h47_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio02_m0804_14h47_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_studio02_m0804_14h47_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio02_m0804_14h47_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio02_m0804_14h47_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio02_m0804_14h47_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_studio02_m0804_14h47_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio02_m0804_14h47_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio02_m0804_14h47_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio02_m0804_14h47_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_studio03_m0804_14h57_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio03_m0804_14h57_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio03_m0804_14h57_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio03_m0804_14h57_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_studio03_m0804_14h57_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio03_m0804_14h57_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio03_m0804_14h57_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio03_m0804_14h57_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_studio03_m0804_14h57_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio03_m0804_14h57_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio03_m0804_14h57_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio03_m0804_14h57_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_studio03_m0804_14h57_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio03_m0804_14h57_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio03_m0804_14h57_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio03_m0804_14h57_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_studio04_m0804_15h02_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio04_m0804_15h02_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio04_m0804_15h02_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio04_m0804_15h02_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_studio04_m0804_15h02_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio04_m0804_15h02_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio04_m0804_15h02_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio04_m0804_15h02_HDR_off/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_studio04_m0804_15h02_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio04_m0804_15h02_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio04_m0804_15h02_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio04_m0804_15h02_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'SetRGB2YUV']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_studio04_m0804_15h02_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio04_m0804_15h02_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE', 'RemoveGains']_1me1s/board_output_postMDOFF_CustomCE.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio04_m0804_15h02_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/drc_comparison_logbase14.0.jpg",
+                "RawCapturePolaris/20251007_OS04A10_studio04_m0804_15h02_SE/fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s/boost_table_comparison_logbase14.0.jpg"
+            ]
+        ]
+    }
+}

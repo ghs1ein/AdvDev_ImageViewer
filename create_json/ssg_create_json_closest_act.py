@@ -7,14 +7,15 @@ import subprocess
 
 
 metric = 'mae'
-experiment_name = 'closest_activations_%s_rel' % metric
+experiment_name = 'closest_activations_%s_rel_se' % metric
 model_name = 'jun_HDR_retune_gui_20250804'
 max_rank_to_show = 5
+tm_ext = 'png'
 # ROOT PATH where the data is stored
 
-graph_root_path = '/hd2/data_hdr/sanity_check/similar_raw_test_to_training/ssg/test_%s_0.1_rel/%s' % (metric, model_name)
+graph_root_path = '/hd2/data_hdr/sanity_check/similar_raw_test_to_training/total_N_similar_hidden1Act_drcs_preds_20251124_mae_0.3_rel/%s' % (model_name)
 evaluation_root_path = '/hd2/data_hdr/evaluation/soft_imagepipe/%s' % model_name
-training_root_path = '/hd2/data_hdr/generated/generated_log_hmf_vin_ltm_cfa/hdr/20250804'
+training_root_path =  '/hd2/data_hdr/generated/generated_log_hmf_vin_ltm_cfa/single_exposure/20250324_omsim'
 current_file_dir = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 
 
@@ -55,7 +56,7 @@ json_dict = {'columns':[],
 json_dict['columns'] = ['Query Image', 'Rank 1','Rank 2', 'Rank 3', 'Rank 4', 'Rank 5', 'Activations', 'Histograms', 'DRC']
 json_dict['root_path'] = [symlink_rel_path_eval_imgs] + [symlink_rel_path_tr_imgs] * 5 + [symlink_rel_path_graphs] * 3
 
-txt_list = unix_path = "/hd2/data_hdr/sanity_check/similar_raw_test_to_training/ssg/fail_cases_2050808.txt"
+txt_list = unix_path = "/hd2/data_hdr/sanity_check/similar_raw_test_to_training/total_N_similar_hidden1Act_drcs_preds_20251124_mae_0.3_rel/fail_cases_20251124.txt"
 filter_list = [line.strip() for line in open(txt_list) if line.strip()]
 
 # tab_list = [p.name for p in Path(root_path).glob('RawCapture*')]
@@ -70,8 +71,11 @@ for json_file in json_list:
         q_img_path_1 = list(Path(evaluation_root_path).glob(os.path.join(q_img, '*_model.jpg')))
         q_img_path_2 = list(Path(evaluation_root_path).glob(os.path.join(q_img, '*_model_avg.jpg')))
         q_img_path = q_img_path_1 or q_img_path_2
+        if not q_img_path:
+            print(f"Warning: No image found for {q_img}")
+            break
         img_name = q_img.split('/')[-1]
-        rank_top_in_order_abs = [d['similar_filenames'].replace('data.mat', 'tm.jpg') for d in details[:max_rank_to_show]]
+        rank_top_in_order_abs = [d['similar_filenames'].replace('data.mat', f'tm.{tm_ext}') for d in details[:max_rank_to_show]]
         rank_top_in_order = [str(Path(d).relative_to(training_root_path)) for d in rank_top_in_order_abs]
         query_img_analysis_name_part = os.path.join(graph_root_path, q_img) + '*'
         graphs = Path(graph_root_path).glob(q_img + '*')
@@ -85,7 +89,7 @@ for json_file in json_list:
         row = [str(q_img_path[0].relative_to(evaluation_root_path))] + rank_top_in_order + [act, hist, drc]
         json_dict['pairs'][img_src_camera].append(row)
 
-with open(os.path.join(current_file_dir, 'json/ssg_%s.json' % experiment_name), 'w') as f:
+with open(os.path.join(current_file_dir, 'json/jun_%s.json' % experiment_name), 'w') as f:
     json.dump(json_dict, f, indent=4)
 
 subprocess.run("ls %s/json > %s/json_list.txt" % (current_file_dir, current_file_dir), shell=True, capture_output=True, text=True)

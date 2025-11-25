@@ -26,6 +26,7 @@ symlink_rel_path = 'symlinks/root_%s' % experiment_name
 symlink_dst = os.path.join(os.path.dirname(os.path.dirname(__file__)), symlink_rel_path)
 create_symlink(root_path, symlink_dst)
 
+
 ##### TO BE PREPARED BY USER #####
 
 # image_path_list_old_model_manual_evk = glob(os.path.join(root_path, 'EVK', model[0], '*/*/*/*board_output_likecamera_AI_False_postMDOFF.jpg')) #evk model 0
@@ -48,6 +49,38 @@ image_path_list_new_retuned_model_evk = [path.replace("['CustomCE', 'DisablePost
 image_path_list_new_retuned_model_fixedval_evk = [path.replace(model[2], model[3]) for path in image_path_list_new_retuned_model_evk] #evk model 1
 # image_path_list_new_retuned_model_fixedval_evk = [path.replace("['CustomCE', 'DisablePostMD', 'DisableChromaScale']", "['DisablePostMD', 'CustomCE']") for path in image_path_list_new_retuned_model_fixedval_evk] #evk model 1
 
+
+# Use the right path for SE data in new model
+image_path_list_new_model_manual_evk = [
+    path.replace(
+        "fromBoardRaw_cameraTuningPkg_['CustomCE', 'DisablePostMD', 'DisableChromaScale']_1me1s",
+        "fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s"
+    ) if 'jun_HDR_retune_gui_20250804' in path and 'SE' in path else path
+    for path in image_path_list_new_model_manual_evk
+]
+image_path_list_new_model_evk = [
+    path.replace(
+        "fromBoardRaw_cameraTuningPkg_['CustomCE', 'DisablePostMD', 'DisableChromaScale']_1me1s",
+        "fromBoardRaw_cameraTuningPkg_['DisablePostMD', 'CustomCE']_1me1s"
+    ) if 'jun_HDR_retune_gui_20250804' in path and 'SE' in path else path
+    for path in image_path_list_new_model_evk
+]
+
+# Use the right path for new model
+image_path_list_new_model_manual_evk = [
+    path.replace(
+        'jun_HDR_retune_gui_20250804',
+        'jun_HDR_retune_gui_20250804/CV2X'
+    ) if 'jun_HDR_retune_gui_20250804' in path else path
+    for path in image_path_list_new_model_manual_evk
+]
+image_path_list_new_model_evk = [
+    path.replace(
+        'jun_HDR_retune_gui_20250804',
+        'jun_HDR_retune_gui_20250804/CV2X'
+    ) if 'jun_HDR_retune_gui_20250804' in path else path
+    for path in image_path_list_new_model_evk
+]
 ##### TO BE PREPARED BY USER END #####
 
 # Create the structure for the json. Do not change unless you know what you are doing
