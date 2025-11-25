@@ -22,7 +22,30 @@
         "symlinks/root_closest_activations_mae_rel_se/graphs"
     ],
     "pairs": {
-        "RawCaptureKaminoHDR": [],
+        "RawCaptureKaminoHDR": [
+            [
+                "RawCaptureKaminoHDR/20241107-115421_OS04A10_parkinglot_cars_11h53_kamino_HDR_edr/dec_OS04A10_parkinglot_cars_11h53_kamino_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17.375-0.0-0.0dB_It1.333-1.333-1.21_000_000_5Frs_model_avg.jpg",
+                "hdrvault/Whipple_Creek_Gazebo/hdrvault_Whipple_Creek_Gazebo_roi004_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/177/sihdr_177_roi010_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/107/sihdr_107_roi004_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/162/sihdr_162_roi001_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/173/sihdr_173_roi004_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "RawCaptureKaminoHDR/20241107-115421_OS04A10_parkinglot_cars_11h53_kamino_HDR_edr_dec_OS04A10_parkinglot_cars_11h53_kamino_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17_act.png",
+                "RawCaptureKaminoHDR/20241107-115421_OS04A10_parkinglot_cars_11h53_kamino_HDR_edr_dec_OS04A10_parkinglot_cars_11h53_kamino_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17.png",
+                "RawCaptureKaminoHDR/20241107-115421_OS04A10_parkinglot_cars_11h53_kamino_HDR_edr_dec_OS04A10_parkinglot_cars_11h53_kamino_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17_drc.png"
+            ],
+            [
+                "RawCaptureKaminoHDR/20241107-113612_OS04A10_parkinglot_11h35_kamino_HDR_mo/dec_OS04A10_parkinglot_11h35_kamino_HDR_mo_2688x1520_16b_MSB_Offs0-1-191_Tg17.625-0.0-0.0dB_It1.681-0.021-0.021_000_000_5Frs_model_avg.jpg",
+                "sihdr/162/sihdr_162_roi010_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "siggraph17/037/siggraph_037_roi002_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/159/sihdr_159_roi037_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/177/sihdr_177_roi025_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/034/sihdr_034_roi025_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "RawCaptureKaminoHDR/20241107-113612_OS04A10_parkinglot_11h35_kamino_HDR_mo_dec_OS04A10_parkinglot_11h35_kamino_HDR_mo_2688x1520_16b_MSB_Offs0-1-191_Tg17_act.png",
+                "RawCaptureKaminoHDR/20241107-113612_OS04A10_parkinglot_11h35_kamino_HDR_mo_dec_OS04A10_parkinglot_11h35_kamino_HDR_mo_2688x1520_16b_MSB_Offs0-1-191_Tg17.png",
+                "RawCaptureKaminoHDR/20241107-113612_OS04A10_parkinglot_11h35_kamino_HDR_mo_dec_OS04A10_parkinglot_11h35_kamino_HDR_mo_2688x1520_16b_MSB_Offs0-1-191_Tg17_drc.png"
+            ]
+        ],
         "RawCapturePolaris": [
             [
                 "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_edr/dec_OS04A10_building02_m0804_13h50_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17.25-0.0-0.0dB_It0.841-0.841-0.841_000_000_Fr1_model.jpg",
@@ -104,7 +127,41 @@
                 "RawCaptureSiriusHDR/20250211-094433_OS02C10_Traffic_9h44_HDROpt_dec_OS02C10_Traffic_9h44_HDROpt_1920x1080_16b_MSB_Offs0-1168-1475_Tg0_drc.png"
             ]
         ],
-        "RawCapturePolarisHDR": [],
+        "RawCapturePolarisHDR": [
+            [
+                "RawCapturePolarisHDR/20240730-153424_OS04A10_city_15h32m_HDR_edr/dec_OS04A10_city_15h32m_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17.875-0.0-0.25dB_It1.743-1.743-0.369_city_15h32m_000_000_5Frs_model_avg.jpg",
+                "sihdr/056/sihdr_056_roi014_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/020/sihdr_020_roi002_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/039/sihdr_039_roi011_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/081/sihdr_081_roi029_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/047/sihdr_047_roi008_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "RawCapturePolarisHDR/20240730-153424_OS04A10_city_15h32m_HDR_edr_dec_OS04A10_city_15h32m_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17_act.png",
+                "RawCapturePolarisHDR/20240730-153424_OS04A10_city_15h32m_HDR_edr_dec_OS04A10_city_15h32m_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17.png",
+                "RawCapturePolarisHDR/20240730-153424_OS04A10_city_15h32m_HDR_edr_dec_OS04A10_city_15h32m_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17_drc.png"
+            ],
+            [
+                "RawCapturePolarisHDR/20241114-150603_OS04A10_PoM_15h05_btrain1105_HDR_mo/dec_OS04A10_PoM_15h05_btrain1105_HDR_mo_2688x1520_16b_MSB_Offs0-1-191_Tg17.5-0.0-0.0dB_It2.685-0.021-0.021_000_000_5Frs_model_avg.jpg",
+                "sihdr/076/sihdr_076_roi010_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/177/sihdr_177_roi025_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/034/sihdr_034_roi025_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/177/sihdr_177_roi000_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/147/sihdr_147_roi004_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "RawCapturePolarisHDR/20241114-150603_OS04A10_PoM_15h05_btrain1105_HDR_mo_dec_OS04A10_PoM_15h05_btrain1105_HDR_mo_2688x1520_16b_MSB_Offs0-1-191_Tg17_act.png",
+                "RawCapturePolarisHDR/20241114-150603_OS04A10_PoM_15h05_btrain1105_HDR_mo_dec_OS04A10_PoM_15h05_btrain1105_HDR_mo_2688x1520_16b_MSB_Offs0-1-191_Tg17.png",
+                "RawCapturePolarisHDR/20241114-150603_OS04A10_PoM_15h05_btrain1105_HDR_mo_dec_OS04A10_PoM_15h05_btrain1105_HDR_mo_2688x1520_16b_MSB_Offs0-1-191_Tg17_drc.png"
+            ],
+            [
+                "RawCapturePolarisHDR/20240730-153312_OS04A10_city_15h32m_HDR_odr/dec_OS04A10_city_15h32m_HDR_odr_2688x1520_16b_MSB_Offs0-1-191_Tg17.875-0.0-0.125dB_It1.722-1.722-0.389_city_15h32m_000_000_5Frs_model_avg.jpg",
+                "sihdr/056/sihdr_056_roi014_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/020/sihdr_020_roi002_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/039/sihdr_039_roi011_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/081/sihdr_081_roi029_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/047/sihdr_047_roi008_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "RawCapturePolarisHDR/20240730-153312_OS04A10_city_15h32m_HDR_odr_dec_OS04A10_city_15h32m_HDR_odr_2688x1520_16b_MSB_Offs0-1-191_Tg17_act.png",
+                "RawCapturePolarisHDR/20240730-153312_OS04A10_city_15h32m_HDR_odr_dec_OS04A10_city_15h32m_HDR_odr_2688x1520_16b_MSB_Offs0-1-191_Tg17.png",
+                "RawCapturePolarisHDR/20240730-153312_OS04A10_city_15h32m_HDR_odr_dec_OS04A10_city_15h32m_HDR_odr_2688x1520_16b_MSB_Offs0-1-191_Tg17_drc.png"
+            ]
+        ],
         "RawCaptureMix": [
             [
                 "RawCaptureMix/20251118_OS04A10_foggyPeople_idefogOff_m0804_10h00_HDR_mo/dec_OS04A10_foggyPeople_idefogOff_m0804_10h00_HDR_mo_2688x1520_16b_MSB_Offs0-1-191_Tg23.5-6.0-0.0dB_It9.963-0.021-0.021_000_000_Fr1_model.jpg",
