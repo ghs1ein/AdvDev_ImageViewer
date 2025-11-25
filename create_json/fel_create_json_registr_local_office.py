@@ -8,7 +8,7 @@ from helpers import create_symlink, filter_file_list
 
 experiment_name = 'fir_rgb_warping_local_office'
 datasets =['office_captures', 'static_office_captures']
-video_frames = ['14_000016','14_00017', '14_00018', '14_00019', '14_00020', '14_00021', '14_00022', '14_00023', '14_00026', '15_00035', '15_00038', '15_00039', '15_00043','15_00044', '15_00045','15_00046','15_00047','15_00048', '16_00016', '16_00018', '16_00020', 
+video_frames = ['14_00016','14_00017', '14_00018', '14_00019', '14_00020', '14_00021', '14_00022', '14_00023', '14_00026', '15_00035', '15_00038', '15_00039', '15_00043','15_00044', '15_00045','15_00046','15_00047','15_00048', '16_00016', '16_00018', '16_00020', 
           '16_00021', '16_00022', '16_00023','16_00024','16_00025', '16_00026','16_00027','16_00036', '16_00037', '16_00038', '16_00039','16_00040','16_00041','16_00043', '16_00057', '16_00060','16_00061','16_00062','16_00063', '16_00064','16_00065','16_00066',
           '16_00067', '16_00068','16_00069','16_00070','16_00071','16_00072', '16_00073','16_00074','16_00075', '16_00076', '16_00078', '16_00080', '16_00081', '16_00082', '16_00083', '16_00085', '16_00087', 
           '16_00089', '16_00096', '16_00098', '17_00005', '17_00008', '17_00010', '17_00011', '17_00012', '17_00013', '17_00029','17_00030', '17_00031', '17_00032','17_00033','17_00043','17_00044','17_00045', 
@@ -52,8 +52,8 @@ json_dict = {'columns':[],
              'root_path': [],
              'pairs': {}
             }
-json_dict['columns'] = ['RGB-orig', 'FIR-orig','homogr-warp', 'fund-mat-warp', 'dense-field-warp','warped-fir' ]
-json_dict['root_path'] = [symlink_rgb_orig, symlink_fir_orig, symlink_output, symlink_output, symlink_output, symlink_output]
+json_dict['columns'] = ['RGB-orig', 'FIR-orig','homogr-warp', 'fund-mat-warp', 'dense-field-warp','warped-fir', 'certainty-map' ]
+json_dict['root_path'] = [symlink_rgb_orig, symlink_fir_orig, symlink_output, symlink_output, symlink_output, symlink_output, symlink_output]
 
 for ds in datasets:
     if ds == 'office_captures':
@@ -66,6 +66,7 @@ for ds in datasets:
     fund_mats = []
     dense_fields= []
     warped_firs = []
+    certainty_maps = []
     for frame in frames:
         rgbs.append('rgb_%s.png' % frame)
         firs.append('fir_%s.png' % frame)
@@ -73,8 +74,9 @@ for ds in datasets:
         fund_mats.append( 'fig1_rgb_%s_fig2_fir_%s_fused_fundamental_roma.jpg' % (frame, frame))
         dense_fields.append( 'fig1_rgb_%s_fig2_fir_%s_warped_intersection.jpg' % (frame, frame))
         warped_firs.append( 'fig1_rgb_%s_fig2_fir_%s_warped_fir.jpg' % (frame, frame))
+        certainty_maps.append( 'fig1_rgb_%s_fig2_fir_%s_certainty.png' % (frame, frame))
 
-    rows = list(zip(rgbs, firs, homogrs, fund_mats, dense_fields, warped_firs))
+    rows = list(zip(rgbs, firs, homogrs, fund_mats, dense_fields, warped_firs, certainty_maps))
 
     json_dict['pairs'][ds] = rows
 
