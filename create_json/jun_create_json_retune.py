@@ -5,9 +5,9 @@ import warnings
 import subprocess
 
 
-experiment_name = f'jun_hdr_train_retune_dataset'
+experiment_name = f'jun_similar_SE_retune_dataset'
 # ROOT PATH where the data is stored
-root_path = '/hd2/data_hdr/generated/generated_log_hmf_vin_ltm_cfa/hdr/'
+root_path = '/hd2/data_hdr/app_tuning/retune/'
 current_file_dir = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 
 
@@ -34,7 +34,7 @@ create_symlink(root_path, symlink_dst)
 ##### TO BE PREPARED BY USER #####
 
 # Create list for first column of the table in order of rows
-drc_path_list_old = glob(os.path.join(root_path, '20241011', '*/*/*drc.jpg'))
+drc_path_list_old = glob(os.path.join(root_path, '*/*drc.jpg'))
 drc_path_list_old = [path.replace(root_path, '') for path in drc_path_list_old]
 image_path_list_old = [path.replace('drc.jpg', 'tm.png') for path in drc_path_list_old]
 
@@ -53,13 +53,14 @@ json_dict = {'columns':[],
              'pairs': {}
             }
 # zip them in order of columns
-display_list = zip(image_path_list_old, image_path_list_new, drc_path_list_old, drc_path_list_new)
-json_dict['root_path'] = [symlink_rel_path, symlink_rel_path, symlink_rel_path, symlink_rel_path]
-json_dict['columns'] = ['Old_data_images', 'New_data_images','Old_data_DRCs', 'New_data_DRCs']
+display_list = zip(image_path_list_old, drc_path_list_old)
+json_dict['root_path'] = [symlink_rel_path, symlink_rel_path]
+json_dict['columns'] = ['similar_data_images', 'similar_data_drc']
 
 # Add data to the json and save it
+dataset = 'SE_similar_patches'
 for kk, item in enumerate(display_list):
-    dataset = item[0].split('/')[-3]
+    #dataset = item[0].split('/')[-2]
     if dataset not in json_dict['pairs']:
         json_dict['pairs'][dataset] = []
     json_dict['pairs'][dataset].append(item)
