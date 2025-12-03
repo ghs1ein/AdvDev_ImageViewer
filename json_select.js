@@ -82,17 +82,17 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 });
 
-// function clearCacheAndReload() {
-//   // Check if the 'nocache' query parameter is already present in the URL to avoid multiple reloads
-//   if (window.location.href.indexOf('nocache') === -1) {
-//     // Clear localStorage and sessionStorage if needed
-//     localStorage.clear();
-//     sessionStorage.clear();
-//     // Optionally, force reload with a unique query parameter to bypass the cache
-//     let currentUrl = window.location.href;
-//     window.location.href = currentUrl + '?nocache=' + new Date().getTime();
-//   }
-// }
+function clearCacheAndReload() {
+  // Check if the 'nocache' query parameter is already present in the URL to avoid multiple reloads
+  if (window.location.href.indexOf('nocache') === -1) {
+    // Clear localStorage and sessionStorage if needed
+    localStorage.clear();
+    sessionStorage.clear();
+    // Optionally, force reload with a unique query parameter to bypass the cache
+    let currentUrl = window.location.href;
+    window.location.href = currentUrl + '?nocache=' + new Date().getTime();
+  }
+}
 
 // Call the function to clear cache and reload the page
 clearCacheAndReload();

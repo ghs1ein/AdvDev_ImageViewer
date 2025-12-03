@@ -7,13 +7,13 @@ import subprocess
 
 
 metric = 'mae'
-experiment_name = 'closest_activations_%s_rel_se' % metric
+experiment_name = 'closest_hist_%s_rel_se' % metric
 model_name = 'jun_HDR_retune_gui_20250804'
 max_rank_to_show = 5
 tm_ext = 'png'
 # ROOT PATH where the data is stored
 
-graph_root_path = '/hd2/data_hdr/sanity_check/similar_raw_test_to_training/total_N_similar_hidden1Act_drcs_preds_20251127_mae_0.3_rel/%s' % (model_name)
+graph_root_path = '/hd2/data_hdr/sanity_check/similar_raw_test_to_training/total_N_similar_hist_drcs_preds_20251201_mae_0.3_rel/%s' % (model_name)
 evaluation_root_path = '/hd2/data_hdr/evaluation/soft_imagepipe/%s' % model_name
 training_root_path =  '/hd2/data_hdr/generated/generated_log_hmf_vin_ltm_cfa/single_exposure/20250324_omsim'
 current_file_dir = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
