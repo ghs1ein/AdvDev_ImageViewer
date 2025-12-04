@@ -1,0 +1,168 @@
+{
+    "columns": [
+        "Query Image",
+        "Rank 1",
+        "Rank 2",
+        "Rank 3",
+        "Rank 4",
+        "Rank 5",
+        "Activations",
+        "Histograms",
+        "DRC"
+    ],
+    "root_path": [
+        "symlinks/root_filterd_closest_activation_mae_rel_se/eval_imgs",
+        "symlinks/root_filterd_closest_activation_mae_rel_se/tr_imgs",
+        "symlinks/root_filterd_closest_activation_mae_rel_se/tr_imgs",
+        "symlinks/root_filterd_closest_activation_mae_rel_se/tr_imgs",
+        "symlinks/root_filterd_closest_activation_mae_rel_se/tr_imgs",
+        "symlinks/root_filterd_closest_activation_mae_rel_se/tr_imgs",
+        "symlinks/root_filterd_closest_activation_mae_rel_se/graphs",
+        "symlinks/root_filterd_closest_activation_mae_rel_se/graphs",
+        "symlinks/root_filterd_closest_activation_mae_rel_se/graphs"
+    ],
+    "pairs": {
+        "RawCapturePolaris": [
+            [
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_edr/dec_OS04A10_building02_m0804_13h50_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17.25-0.0-0.0dB_It0.841-0.841-0.841_000_000_Fr1_model.jpg",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_edr_dec_OS04A10_building02_m0804_13h50_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17_act.png",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_edr_dec_OS04A10_building02_m0804_13h50_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17.png",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_edr_dec_OS04A10_building02_m0804_13h50_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17_drc.png"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_odr/dec_OS04A10_building02_m0804_13h50_HDR_odr_2688x1520_16b_MSB_Offs0-1-191_Tg11.625-0.125-0.125dB_It0.82-0.82-0.82_000_000_Fr1_model.jpg",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_odr_dec_OS04A10_building02_m0804_13h50_HDR_odr_2688x1520_16b_MSB_Offs0-1-191_Tg11_act.png",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_odr_dec_OS04A10_building02_m0804_13h50_HDR_odr_2688x1520_16b_MSB_Offs0-1-191_Tg11.png",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_odr_dec_OS04A10_building02_m0804_13h50_HDR_odr_2688x1520_16b_MSB_Offs0-1-191_Tg11_drc.png"
+            ],
+            [
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_mo/dec_OS04A10_building02_m0804_13h50_HDR_mo_2688x1520_16b_MSB_Offs0-1-191_Tg17.5-0.0-0.0dB_It1.907-0.021-0.021_000_000_Fr1_model.jpg",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_mo_dec_OS04A10_building02_m0804_13h50_HDR_mo_2688x1520_16b_MSB_Offs0-1-191_Tg17_act.png",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_mo_dec_OS04A10_building02_m0804_13h50_HDR_mo_2688x1520_16b_MSB_Offs0-1-191_Tg17.png",
+                "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_mo_dec_OS04A10_building02_m0804_13h50_HDR_mo_2688x1520_16b_MSB_Offs0-1-191_Tg17_drc.png"
+            ]
+        ],
+        "RawCaptureSiriusHDR": [
+            [
+                "RawCaptureSiriusHDR/20250220-173857_OS02C10_Traffic__20250220_17H30_HDROpt/dec_OS02C10_Traffic__20250220_17H30_HDROpt_1920x1080_16b_MSB_Offs0-1168-1475_Tg5.625-2.812-0.0dB_It16.62-5.74-1.98_000_000_5Frs_model_avg.jpg",
+                "sihdr/177/sihdr_177_roi032_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/161/sihdr_161_roi041_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/083/sihdr_083_roi029_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "funt/S0850/funt_S0850_roi002_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "funt/S0840/funt_S0840_roi002_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "RawCaptureSiriusHDR/20250220-173857_OS02C10_Traffic__20250220_17H30_HDROpt_dec_OS02C10_Traffic__20250220_17H30_HDROpt_1920x1080_16b_MSB_Offs0-1168-1475_Tg5_act.png",
+                "RawCaptureSiriusHDR/20250220-173857_OS02C10_Traffic__20250220_17H30_HDROpt_dec_OS02C10_Traffic__20250220_17H30_HDROpt_1920x1080_16b_MSB_Offs0-1168-1475_Tg5.png",
+                "RawCaptureSiriusHDR/20250220-173857_OS02C10_Traffic__20250220_17H30_HDROpt_dec_OS02C10_Traffic__20250220_17H30_HDROpt_1920x1080_16b_MSB_Offs0-1168-1475_Tg5_drc.png"
+            ],
+            [
+                "RawCaptureSiriusHDR/20250211-161932_OS02C10_Traffic_16H20_HDROpt/dec_OS02C10_Traffic_16H20_HDROpt_1920x1080_16b_MSB_Offs0-1168-1475_Tg0.0-0.0-0.188dB_It2.2-1.28-0.74_000_000_5Frs_model_avg.jpg",
+                "funt/S1300/funt_S1300_roi002_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "funt/S0320/funt_S0320_roi002_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/097/sihdr_097_roi002_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/119/sihdr_119_roi001_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/161/sihdr_161_roi001_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "RawCaptureSiriusHDR/20250211-161932_OS02C10_Traffic_16H20_HDROpt_dec_OS02C10_Traffic_16H20_HDROpt_1920x1080_16b_MSB_Offs0-1168-1475_Tg0_act.png",
+                "RawCaptureSiriusHDR/20250211-161932_OS02C10_Traffic_16H20_HDROpt_dec_OS02C10_Traffic_16H20_HDROpt_1920x1080_16b_MSB_Offs0-1168-1475_Tg0.png",
+                "RawCaptureSiriusHDR/20250211-161932_OS02C10_Traffic_16H20_HDROpt_dec_OS02C10_Traffic_16H20_HDROpt_1920x1080_16b_MSB_Offs0-1168-1475_Tg0_drc.png"
+            ],
+            [
+                "RawCaptureSiriusHDR/20250211-094433_OS02C10_Traffic_9h44_HDROpt/dec_OS02C10_Traffic_9h44_HDROpt_1920x1080_16b_MSB_Offs0-1168-1475_Tg0.375-0.562-0.375dB_It0.26-0.2-0.16_000_000_5Frs_model_avg.jpg",
+                "sihdr/144/sihdr_144_roi014_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "funt/S0860/funt_S0860_roi002_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/182/sihdr_182_roi008_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "funt/S0540/funt_S0540_roi002_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/182/sihdr_182_roi005_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "RawCaptureSiriusHDR/20250211-094433_OS02C10_Traffic_9h44_HDROpt_dec_OS02C10_Traffic_9h44_HDROpt_1920x1080_16b_MSB_Offs0-1168-1475_Tg0_act.png",
+                "RawCaptureSiriusHDR/20250211-094433_OS02C10_Traffic_9h44_HDROpt_dec_OS02C10_Traffic_9h44_HDROpt_1920x1080_16b_MSB_Offs0-1168-1475_Tg0.png",
+                "RawCaptureSiriusHDR/20250211-094433_OS02C10_Traffic_9h44_HDROpt_dec_OS02C10_Traffic_9h44_HDROpt_1920x1080_16b_MSB_Offs0-1168-1475_Tg0_drc.png"
+            ]
+        ],
+        "RawCapturePolarisHDR": [
+            [
+                "RawCapturePolarisHDR/20240730-153424_OS04A10_city_15h32m_HDR_edr/dec_OS04A10_city_15h32m_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17.875-0.0-0.25dB_It1.743-1.743-0.369_city_15h32m_000_000_5Frs_model_avg.jpg",
+                "sihdr/042/sihdr_042_roi008_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/061/sihdr_061_roi005_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/025/sihdr_025_roi005_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/042/sihdr_042_roi011_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/092/sihdr_092_roi005_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "RawCapturePolarisHDR/20240730-153424_OS04A10_city_15h32m_HDR_edr_dec_OS04A10_city_15h32m_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17_act.png",
+                "RawCapturePolarisHDR/20240730-153424_OS04A10_city_15h32m_HDR_edr_dec_OS04A10_city_15h32m_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17.png",
+                "RawCapturePolarisHDR/20240730-153424_OS04A10_city_15h32m_HDR_edr_dec_OS04A10_city_15h32m_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17_drc.png"
+            ],
+            [
+                "RawCapturePolarisHDR/20240730-153312_OS04A10_city_15h32m_HDR_odr/dec_OS04A10_city_15h32m_HDR_odr_2688x1520_16b_MSB_Offs0-1-191_Tg17.875-0.0-0.125dB_It1.722-1.722-0.389_city_15h32m_000_000_5Frs_model_avg.jpg",
+                "sihdr/042/sihdr_042_roi011_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/042/sihdr_042_roi008_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/061/sihdr_061_roi005_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/025/sihdr_025_roi005_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "sihdr/092/sihdr_092_roi005_OS04A10_L12-L12c_w_SE_10000lx_30fps_It0.38_Ag1x_Dg1x_Cg1x_SOg1x_Offs0_16b_2688x1520_001.raw_tm.png",
+                "RawCapturePolarisHDR/20240730-153312_OS04A10_city_15h32m_HDR_odr_dec_OS04A10_city_15h32m_HDR_odr_2688x1520_16b_MSB_Offs0-1-191_Tg17_act.png",
+                "RawCapturePolarisHDR/20240730-153312_OS04A10_city_15h32m_HDR_odr_dec_OS04A10_city_15h32m_HDR_odr_2688x1520_16b_MSB_Offs0-1-191_Tg17.png",
+                "RawCapturePolarisHDR/20240730-153312_OS04A10_city_15h32m_HDR_odr_dec_OS04A10_city_15h32m_HDR_odr_2688x1520_16b_MSB_Offs0-1-191_Tg17_drc.png"
+            ]
+        ],
+        "RawCaptureMix": [
+            [
+                "RawCaptureMix/20251118_OS04A10_foggyPeople_idefogOff_m0804_10h00_HDR_mo/dec_OS04A10_foggyPeople_idefogOff_m0804_10h00_HDR_mo_2688x1520_16b_MSB_Offs0-1-191_Tg23.5-6.0-0.0dB_It9.963-0.021-0.021_000_000_Fr1_model.jpg",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "RawCaptureMix/20251118_OS04A10_foggyPeople_idefogOff_m0804_10h00_HDR_mo_dec_OS04A10_foggyPeople_idefogOff_m0804_10h00_HDR_mo_2688x1520_16b_MSB_Offs0-1-191_Tg23_act.png",
+                "RawCaptureMix/20251118_OS04A10_foggyPeople_idefogOff_m0804_10h00_HDR_mo_dec_OS04A10_foggyPeople_idefogOff_m0804_10h00_HDR_mo_2688x1520_16b_MSB_Offs0-1-191_Tg23.png",
+                "RawCaptureMix/20251118_OS04A10_foggyPeople_idefogOff_m0804_10h00_HDR_mo_dec_OS04A10_foggyPeople_idefogOff_m0804_10h00_HDR_mo_2688x1520_16b_MSB_Offs0-1-191_Tg23_drc.png"
+            ]
+        ],
+        "RawCaptureSirius": [
+            [
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_edr/dec_OS05A20_building01_m0804_15h41_HDR_edr_2592x1944_16b_MSB_Offs0-311_Tg5.062-4.312dB_It9.974-1.987_000_000_Fr1_model.jpg",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_edr_dec_OS05A20_building01_m0804_15h41_HDR_edr_2592x1944_16b_MSB_Offs0-311_Tg5_act.png",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_edr_dec_OS05A20_building01_m0804_15h41_HDR_edr_2592x1944_16b_MSB_Offs0-311_Tg5.png",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_edr_dec_OS05A20_building01_m0804_15h41_HDR_edr_2592x1944_16b_MSB_Offs0-311_Tg5_drc.png"
+            ],
+            [
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_odr/dec_OS05A20_building01_m0804_15h41_HDR_odr_2592x1944_16b_MSB_Offs0-311_Tg0.0-0.0dB_It9.614-1.987_000_000_Fr1_model.jpg",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_odr_dec_OS05A20_building01_m0804_15h41_HDR_odr_2592x1944_16b_MSB_Offs0-311_Tg0_act.png",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_odr_dec_OS05A20_building01_m0804_15h41_HDR_odr_2592x1944_16b_MSB_Offs0-311_Tg0.png",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_odr_dec_OS05A20_building01_m0804_15h41_HDR_odr_2592x1944_16b_MSB_Offs0-311_Tg0_drc.png"
+            ],
+            [
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_off/dec_OS05A20_building01_m0804_15h41_HDR_off_2592x1944_16b_MSB_Offs0-311_Tg0.938-0.0dB_It9.987-0.013_000_000_Fr1_model.jpg",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_off_dec_OS05A20_building01_m0804_15h41_HDR_off_2592x1944_16b_MSB_Offs0-311_Tg0_act.png",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_off_dec_OS05A20_building01_m0804_15h41_HDR_off_2592x1944_16b_MSB_Offs0-311_Tg0.png",
+                "RawCaptureSirius/20251007_OS05A20_building01_m0804_15h41_HDR_off_dec_OS05A20_building01_m0804_15h41_HDR_off_2592x1944_16b_MSB_Offs0-311_Tg0_drc.png"
+            ]
+        ]
+    }
+}
