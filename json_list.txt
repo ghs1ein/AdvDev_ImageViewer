@@ -3,6 +3,7 @@ jun_evk_model_vs_classic_AI0.json
 jun_evk_vs_softpipe_AI0.json
 jun_evk_vs_softpipe_AI1.json
 jun_hdr_train_retuned_dataset.json
+jun_jun_closest_activations_mae_rel_se.json
 jun_live_test_HDRoff_foggychart.json
 jun_live_test_SE_HDRoff_results.json
 jun_live_test_standardRGB2YUV_OP_HDR.json

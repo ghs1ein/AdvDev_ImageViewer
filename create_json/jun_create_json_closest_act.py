@@ -56,7 +56,7 @@ json_dict = {'columns':[],
              'root_path': [],
              'pairs': {}
             }
-json_dict['columns'] = ['Query Image', 'Rank 1','Rank 2', 'Rank 3', 'Rank 4', 'Rank 5', 'Activations', 'Histograms', 'DRC']
+json_dict['columns'] = ['Query Image', 'Rank 1','Rank 2', 'Rank 3', 'Rank 4', 'Rank 5', 'Activations', 'Histograms', 'Histogram PWPB filtered']
 json_dict['root_path'] = [symlink_rel_path_eval_imgs] + [symlink_rel_path_tr_imgs] * 5 + [symlink_rel_path_graphs] * 3
 
 txt_list = unix_path = "/hd2/data_hdr/sanity_check/similar_raw_test_to_training/total_N_similar_hidden1Act_drcs_preds_20251127_mae_0.3_rel/fail_cases_20251127.txt"
@@ -90,9 +90,11 @@ for json_file in json_list:
                 act = str(graph.relative_to(graph_root_path))
             elif '_drc.' in str(graph):
                 drc = str(graph.relative_to(graph_root_path))
+            elif '_pwpb_th_' in str(graph):
+                hist_filtered = str(graph.relative_to(graph_root_path))
             else:
                 hist = str(graph.relative_to(graph_root_path))
-        row = [str(q_img_path[0].relative_to(evaluation_root_path))] + rank_top_in_order + [act, hist, drc]
+        row = [str(q_img_path[0].relative_to(evaluation_root_path))] + rank_top_in_order + [act, hist, hist_filtered]
         json_dict['pairs'][img_src_camera].append(row)
 
 with open(os.path.join(current_file_dir, 'json/jun_%s.json' % experiment_name), 'w') as f:
