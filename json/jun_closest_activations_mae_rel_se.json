@@ -22,6 +22,7 @@
         "symlinks/root_closest_activations_mae_rel_se/graphs"
     ],
     "pairs": {
+        "RawCaptureKaminoHDR": [],
         "RawCapturePolaris": [
             [
                 "RawCapturePolaris/20251007_OS04A10_building02_m0804_13h50_HDR_edr/dec_OS04A10_building02_m0804_13h50_HDR_edr_2688x1520_16b_MSB_Offs0-1-191_Tg17.25-0.0-0.0dB_It0.841-0.841-0.841_000_000_Fr1_model.jpg",
