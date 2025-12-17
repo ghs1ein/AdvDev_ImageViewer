@@ -34,8 +34,8 @@ frames_191223_6 = [
 ]
 
 
-root_path_rgb = '/hd3/data/stijn_synced/'
-root_path_fir = '/hd3/data/stijn_synced/'
+root_path_rgb = '/hd3/data/stijn_night_synced/'
+root_path_fir = '/hd3/data/stijn_night_synced/'
 output_root_path = '/hd2/buf1ein/data/minima/stijn_night/'
 
 current_file_dir = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))

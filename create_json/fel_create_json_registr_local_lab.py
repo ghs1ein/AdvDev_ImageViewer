@@ -40,8 +40,8 @@ json_dict = {'columns':[],
              'root_path': [],
              'pairs': {}
             }
-json_dict['columns'] = ['RGB-orig', 'FIR-orig','homogr-warp', 'fund-mat-warp', 'dense-field-warp', 'fir-warped']
-json_dict['root_path'] = [symlink_rgb_orig, symlink_fir_orig, symlink_output, symlink_output, symlink_output, symlink_output]
+json_dict['columns'] = ['RGB-orig', 'FIR-orig','homogr-warp', 'fund-mat-warp', 'dense-field-warp', 'fir-warped', 'certainty-map']
+json_dict['root_path'] = [symlink_rgb_orig, symlink_fir_orig, symlink_output, symlink_output, symlink_output, symlink_output, symlink_output]
 
 for ds in datasets:
     rgbs= []
@@ -50,6 +50,7 @@ for ds in datasets:
     fund_mats = []
     dense_fields= []
     fir_warps = []
+    c_maps = []
     for frame in frames:
         rgbs.append('rgb_%s.png' % frame)
         firs.append('fir_%s.png' % frame)
@@ -57,8 +58,9 @@ for ds in datasets:
         fund_mats.append( 'fig1_rgb_%s_fig2_fir_%s_fused_fundamental_roma.jpg' % (frame, frame))
         dense_fields.append( 'fig1_rgb_%s_fig2_fir_%s_warped_intersection.jpg' % (frame, frame))
         fir_warps.append( 'fig1_rgb_%s_fig2_fir_%s_warped_fir.jpg' % (frame, frame))
+        c_maps.append( 'fig1_rgb_%s_fig2_fir_%s_certainty.png' % (frame, frame))
 
-    rows = list(zip(rgbs, firs, homogrs, fund_mats, dense_fields, fir_warps))
+    rows = list(zip(rgbs, firs, homogrs, fund_mats, dense_fields, fir_warps, c_maps))
 
     json_dict['pairs'][ds] = rows
 
